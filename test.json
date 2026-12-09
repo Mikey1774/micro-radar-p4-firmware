@@ -1,14 +1,17 @@
 {
   "channel": "test",
-  "version": "0.1.276-p4-dev",
-  "build": 276,
-  "elf_sha256": "745e483a4d15086372550370d76c696f327dc1b0483eefbf0a64f3c8a5c27ac5",
-  "url": "https://github.com/Mikey1774/micro-radar-p4-firmware/releases/download/b276-745e483a/micro-radar-p4.bin",
-  "size": 3936256,
-  "sha256": "a97d79bd731f62d2a5bc455edaa3ff9b270bf68c7562c9f62998b286d2f9767d",
-  "commit": "70ee84170120c84f02cf59b91e4420b2da712809",
+  "version": "0.1.615-p4-dev",
+  "build": 615,
+  "elf_sha256": "598de19f081e68164b523c5e8786e8d0d6af1c341a585fbe00b9567a79c9b833",
+  "url": "https://github.com/Mikey1774/micro-radar-p4-firmware/releases/download/b615-598de19f/micro-radar-p4.bin",
+  "size": 6033408,
+  "sha256": "e7a2f8f985bf92196ff7dab42e108a03759bd922b1b7a830a4ee534fce9ee971",
+  "commit": "91440069388a5ca91ec2420fc29908f2ae24e12d",
   "notes": [
-    "First update over WiFi"
+    "Works on the new radar boards as well as the original",
+    "Each radar now gets the update made for its own chip",
+    "Clearer message if an update is for a different chip"
   ],
-  "published": "2026-09-29T19:30:32Z"
+  "published": "2026-12-09T18:03:28Z",
+  "chip": "v1"
 }
