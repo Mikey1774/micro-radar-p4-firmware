@@ -1,0 +1,17 @@
+{
+  "channel": "stable",
+  "version": "0.1.615-p4-dev",
+  "build": 615,
+  "elf_sha256": "3e88b9fe3b2908c758785406d39ce0602d34c3a0307b813fdddc1506b1ad72e8",
+  "url": "https://github.com/Mikey1774/micro-radar-p4-firmware/releases/download/b615-598de19f/micro-radar-p4-v3.bin",
+  "size": 6033408,
+  "sha256": "ea3398dfd0053143b5959d2e39a3a00e8554570114d4570541216cb646a3f7fd",
+  "commit": "91440069388a5ca91ec2420fc29908f2ae24e12d",
+  "notes": [
+    "Works on the new radar boards as well as the original",
+    "Each radar now gets the update made for its own chip",
+    "Clearer message if an update is for a different chip"
+  ],
+  "published": "2026-12-09T18:03:28Z",
+  "chip": "v3"
+}
