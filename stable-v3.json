@@ -1,17 +1,22 @@
 {
   "channel": "stable",
-  "version": "0.1.615-p4-dev",
-  "build": 615,
-  "elf_sha256": "3e88b9fe3b2908c758785406d39ce0602d34c3a0307b813fdddc1506b1ad72e8",
-  "url": "https://github.com/Mikey1774/micro-radar-p4-firmware/releases/download/b615-598de19f/micro-radar-p4-v3.bin",
+  "version": "0.1.680-p4-dev",
+  "build": 680,
+  "elf_sha256": "f102b8addf82415827dab67591714f8698a21da4c0a2c49aee97859a1130f749",
+  "url": "https://github.com/Mikey1774/micro-radar-p4-firmware/releases/download/b680-17cfbafa/micro-radar-p4-v3.bin",
   "size": 6033408,
-  "sha256": "ea3398dfd0053143b5959d2e39a3a00e8554570114d4570541216cb646a3f7fd",
-  "commit": "91440069388a5ca91ec2420fc29908f2ae24e12d",
+  "sha256": "a3145d63965e74a3dd19c59b0a789b14660395f97eb7e2800d23a92bf62021d5",
+  "commit": "0de933acac93e9430154dc7b60ecf2300127de0c",
   "notes": [
-    "Works on the new radar boards as well as the original",
-    "Each radar now gets the update made for its own chip",
-    "Clearer message if an update is for a different chip"
+    "New Flight Deck colours, day and night",
+    "Tap the map for a control panel: mute, volume, brightness, map colour",
+    "Aircraft trails, full length, with a Trails button",
+    "Simpler phone page: Places, Airports and Aircraft",
+    "Airport page on the phone: runways, arrivals and departures",
+    "Remembers your last 5 WiFi networks",
+    "Factory reset on the phone page and the radar",
+    "Steadier WiFi after an update on new boards"
   ],
-  "published": "2026-12-09T18:03:28Z",
+  "published": "2026-12-15T21:07:30Z",
   "chip": "v3"
 }
