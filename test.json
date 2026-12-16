@@ -1,17 +1,19 @@
 {
   "channel": "test",
-  "version": "0.1.682-p4-dev",
-  "build": 682,
-  "elf_sha256": "f3b49907da29b26ada7a0e55220e1d5937dbc2753edae04e110fc1d47f383a49",
-  "url": "https://github.com/Mikey1774/micro-radar-p4-firmware/releases/download/b682-f3b49907/micro-radar-p4.bin",
+  "version": "0.1.684-p4-dev",
+  "build": 684,
+  "elf_sha256": "ff067cec687bbf48b45df5371a18e03ae3cc6ed54faa236c7cdcdec7d071e9be",
+  "url": "https://github.com/Mikey1774/micro-radar-p4-firmware/releases/download/b684-ff067cec/micro-radar-p4.bin",
   "size": 6033408,
-  "sha256": "3c08b3b78072b82586d7fc3c71fbaed2345a85a1f159884060f271c43b713289",
-  "commit": "f41c9d16596fa02144648ef0ce9e6f542e1d8959",
+  "sha256": "2bbbe947cba2028d48dba79eb0ecc0a9c41d60ffe67c25eaaf56fd07af8fe48a",
+  "commit": "9f7473313afd1bbe09c48783268f7744740542b3",
   "notes": [
-    "Clock sets as soon as WiFi connects",
-    "Backup time sources if one is blocked",
-    "Setup screen shows map and aircraft loading"
+    "Airport mode is simpler: no counts, just Arrivals, Departures or Both.",
+    "Small airfields get one Airport mode button: every plane within 5 miles.",
+    "Black edge on the airport mode banner, black line on top of the controls.",
+    "Runway names no longer sit under other runways.",
+    "Holding a finger on the map no longer moves it: set the view from your phone."
   ],
-  "published": "2026-12-16T10:51:37Z",
+  "published": "2026-12-16T16:53:36Z",
   "chip": "v1"
 }
