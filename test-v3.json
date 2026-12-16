@@ -1,18 +1,17 @@
 {
   "channel": "test",
-  "version": "0.1.681-p4-dev",
-  "build": 681,
-  "elf_sha256": "b84cf82671c2f4b53a05380b5cf01ee375f46a71238bd6d078b53e2c4a737c0d",
-  "url": "https://github.com/Mikey1774/micro-radar-p4-firmware/releases/download/b681-8142e121/micro-radar-p4-v3.bin",
+  "version": "0.1.682-p4-dev",
+  "build": 682,
+  "elf_sha256": "7a74156c41d5b1e9ea4a63ea20e4b1816d9b935c96318dd47e2acc79707639b9",
+  "url": "https://github.com/Mikey1774/micro-radar-p4-firmware/releases/download/b682-f3b49907/micro-radar-p4-v3.bin",
   "size": 6033408,
-  "sha256": "43cf60546dad4deb48c2b0d58c9b1a95a0030fa37334f3729d569c35b78987ae",
-  "commit": "3006884d5e5056dd5297b5fa2997fb4acb99accf",
+  "sha256": "d1461615445383262aef82647d51586cfb65a805b2f442648d34052697a16dfb",
+  "commit": "f41c9d16596fa02144648ef0ce9e6f542e1d8959",
   "notes": [
-    "New Update available tag at the bottom of the screen",
-    "Later button: hides the update for a day",
-    "Safer updates: a failed update goes back cleanly",
-    "Steadier WiFi on new boards after a failed update"
+    "Clock sets as soon as WiFi connects",
+    "Backup time sources if one is blocked",
+    "Setup screen shows map and aircraft loading"
   ],
-  "published": "2026-12-16T00:19:35Z",
+  "published": "2026-12-16T10:51:37Z",
   "chip": "v3"
 }
