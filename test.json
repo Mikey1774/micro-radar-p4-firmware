@@ -1,22 +1,18 @@
 {
   "channel": "test",
-  "version": "0.1.680-p4-dev",
-  "build": 680,
-  "elf_sha256": "17cfbafa8a32d7a37bcacb091124205ffb215724819a549a79e5cbf8eae369cb",
-  "url": "https://github.com/Mikey1774/micro-radar-p4-firmware/releases/download/b680-17cfbafa/micro-radar-p4.bin",
+  "version": "0.1.681-p4-dev",
+  "build": 681,
+  "elf_sha256": "8142e121bf3711443739919f1b70aeec378cc2b511a1afdba75f0fd78f384c45",
+  "url": "https://github.com/Mikey1774/micro-radar-p4-firmware/releases/download/b681-8142e121/micro-radar-p4.bin",
   "size": 6033408,
-  "sha256": "f4ec2b66e5bbb3953ceedd9013583ddbc07ffabef181974a2a8c19b4dd1a9157",
-  "commit": "0de933acac93e9430154dc7b60ecf2300127de0c",
+  "sha256": "2c881bfdbe3122aa2f49f31ae9b27815cdc4dbb8fd6f851b9b46309f2f3f3392",
+  "commit": "3006884d5e5056dd5297b5fa2997fb4acb99accf",
   "notes": [
-    "New Flight Deck colours, day and night",
-    "Tap the map for a control panel: mute, volume, brightness, map colour",
-    "Aircraft trails, full length, with a Trails button",
-    "Simpler phone page: Places, Airports and Aircraft",
-    "Airport page on the phone: runways, arrivals and departures",
-    "Remembers your last 5 WiFi networks",
-    "Factory reset on the phone page and the radar",
-    "Steadier WiFi after an update on new boards"
+    "New Update available tag at the bottom of the screen",
+    "Later button: hides the update for a day",
+    "Safer updates: a failed update goes back cleanly",
+    "Steadier WiFi on new boards after a failed update"
   ],
-  "published": "2026-12-15T21:07:30Z",
+  "published": "2026-12-16T00:19:35Z",
   "chip": "v1"
 }
