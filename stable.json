@@ -1,22 +1,21 @@
 {
   "channel": "stable",
-  "version": "0.1.680-p4-dev",
-  "build": 680,
-  "elf_sha256": "17cfbafa8a32d7a37bcacb091124205ffb215724819a549a79e5cbf8eae369cb",
-  "url": "https://github.com/Mikey1774/micro-radar-p4-firmware/releases/download/b680-17cfbafa/micro-radar-p4.bin",
-  "size": 6033408,
-  "sha256": "f4ec2b66e5bbb3953ceedd9013583ddbc07ffabef181974a2a8c19b4dd1a9157",
-  "commit": "0de933acac93e9430154dc7b60ecf2300127de0c",
+  "version": "0.1.686-p4-dev",
+  "build": 686,
+  "elf_sha256": "c2bbd2d666f1ee2389f5cbcc2ca9576d082c99e739252d11731318217cd551cf",
+  "url": "https://github.com/Mikey1774/micro-radar-p4-firmware/releases/download/b686-c2bbd2d6/micro-radar-p4.bin",
+  "size": 6426624,
+  "sha256": "2d6c63cd903d3dac033ed1057f487246df13c70820a893def8ba1c7368ee6161",
+  "commit": "1f70f66f404882395087a7804c132765a84f9c34",
   "notes": [
-    "New Flight Deck colours, day and night",
-    "Tap the map for a control panel: mute, volume, brightness, map colour",
-    "Aircraft trails, full length, with a Trails button",
-    "Simpler phone page: Places, Airports and Aircraft",
-    "Airport page on the phone: runways, arrivals and departures",
-    "Remembers your last 5 WiFi networks",
-    "Factory reset on the phone page and the radar",
-    "Steadier WiFi after an update on new boards"
+    "New look: black glass and A380 cockpit colours on the radar and the phone page",
+    "Update pill now sits at the bottom, with a Later button; safer failed updates",
+    "Clock sets itself as soon as WiFi joins; plain green read-out digits",
+    "Setup's All set screen shows map and aircraft progress",
+    "Airport mode: airfield view, clear runway names, clearer Arrivals/Departures keys",
+    "Map chooser: green round the map in use",
+    "Holding a finger on the map no longer does anything"
   ],
-  "published": "2026-12-15T21:07:30Z",
+  "published": "2026-12-18T10:52:47Z",
   "chip": "v1"
 }
