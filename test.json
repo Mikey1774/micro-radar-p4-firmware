@@ -1,19 +1,19 @@
 {
   "channel": "test",
-  "version": "0.1.684-p4-dev",
-  "build": 684,
-  "elf_sha256": "ff067cec687bbf48b45df5371a18e03ae3cc6ed54faa236c7cdcdec7d071e9be",
-  "url": "https://github.com/Mikey1774/micro-radar-p4-firmware/releases/download/b684-ff067cec/micro-radar-p4.bin",
-  "size": 6033408,
-  "sha256": "2bbbe947cba2028d48dba79eb0ecc0a9c41d60ffe67c25eaaf56fd07af8fe48a",
-  "commit": "9f7473313afd1bbe09c48783268f7744740542b3",
+  "version": "0.1.686-p4-dev",
+  "build": 686,
+  "elf_sha256": "c2bbd2d666f1ee2389f5cbcc2ca9576d082c99e739252d11731318217cd551cf",
+  "url": "https://github.com/Mikey1774/micro-radar-p4-firmware/releases/download/b686-c2bbd2d6/micro-radar-p4.bin",
+  "size": 6426624,
+  "sha256": "2d6c63cd903d3dac033ed1057f487246df13c70820a893def8ba1c7368ee6161",
+  "commit": "1f70f66f404882395087a7804c132765a84f9c34",
   "notes": [
-    "Airport mode is simpler: no counts, just Arrivals, Departures or Both.",
-    "Small airfields get one Airport mode button: every plane within 5 miles.",
-    "Black edge on the airport mode banner, black line on top of the controls.",
-    "Runway names no longer sit under other runways.",
-    "Holding a finger on the map no longer moves it: set the view from your phone."
+    "New look: black glass and A380 cockpit colours on the radar and the phone page",
+    "Clock: plain green read-out digits on black, no box round them",
+    "Map chooser: grey rims, green round the map in use",
+    "Airport mode: clearer Arrivals, Departures and Both keys",
+    "The look switcher and the other preview looks are gone"
   ],
-  "published": "2026-12-16T16:53:36Z",
+  "published": "2026-12-18T10:52:47Z",
   "chip": "v1"
 }
