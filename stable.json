@@ -1,12 +1,12 @@
 {
   "channel": "stable",
-  "version": "0.1.686-p4-dev",
-  "build": 686,
-  "elf_sha256": "c2bbd2d666f1ee2389f5cbcc2ca9576d082c99e739252d11731318217cd551cf",
-  "url": "https://github.com/Mikey1774/micro-radar-p4-firmware/releases/download/b686-c2bbd2d6/micro-radar-p4.bin",
+  "version": "0.1.687-p4-dev",
+  "build": 687,
+  "elf_sha256": "6097a10199660f931cb0c599742d0bd20f0b0788803527d110cc796ba03c70d0",
+  "url": "https://github.com/Mikey1774/micro-radar-p4-firmware/releases/download/b687-6097a101/micro-radar-p4.bin",
   "size": 6426624,
-  "sha256": "2d6c63cd903d3dac033ed1057f487246df13c70820a893def8ba1c7368ee6161",
-  "commit": "1f70f66f404882395087a7804c132765a84f9c34",
+  "sha256": "33bd6f11ae4aee04af3548ebfcff5747b9dc895a210f674c2656bc3c6ac8ac19",
+  "commit": "bdf7cb97f7a889b476bff0a798408c46266aabc4",
   "notes": [
     "New look: black glass and A380 cockpit colours on the radar and the phone page",
     "Update pill now sits at the bottom, with a Later button; safer failed updates",
@@ -14,8 +14,9 @@
     "Setup's All set screen shows map and aircraft progress",
     "Airport mode: airfield view, clear runway names, clearer Arrivals/Departures keys",
     "Map chooser: green round the map in use",
-    "Holding a finger on the map no longer does anything"
+    "Holding a finger on the map no longer does anything",
+    "Airport card and Following pill are easier to read"
   ],
-  "published": "2026-12-18T10:52:47Z",
+  "published": "2026-12-18T11:36:04Z",
   "chip": "v1"
 }
