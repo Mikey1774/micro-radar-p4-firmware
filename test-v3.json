@@ -1,15 +1,18 @@
 {
   "channel": "test",
-  "version": "0.1.687-p4-dev",
-  "build": 687,
-  "elf_sha256": "4083e2d5783a488268a2022f93d82c1e24e91bb927be69b47094bc07d4f4121c",
-  "url": "https://github.com/Mikey1774/micro-radar-p4-firmware/releases/download/b687-6097a101/micro-radar-p4-v3.bin",
+  "version": "0.1.691-p4-dev",
+  "build": 691,
+  "elf_sha256": "cfd82fb7dfaae5d451df61a002c0af1493b6cd8e4d7b055c518d61aacbadf22c",
+  "url": "https://github.com/Mikey1774/micro-radar-p4-firmware/releases/download/b691-5efd7024/micro-radar-p4-v3.bin",
   "size": 6426624,
-  "sha256": "09599c55a1570d37bff2707ec49ea05e2c53d89b5df38a428a1e79cd97c75ba4",
-  "commit": "bdf7cb97f7a889b476bff0a798408c46266aabc4",
+  "sha256": "30bc4a8b2a0298322ed9e02ef0ecb1def07ad55a464e9a8c7833da1b60ca08ab",
+  "commit": "6b12c4e12f7d6327900bae17de109da36d7a9f51",
   "notes": [
-    "Cockpit look: airport card and Following pill are easier to read"
+    "NEW: Orientate - your radar now matches the view from your window!",
+    "Plane on your left? It's on the left of the screen too",
+    "Look at the radar, look up, and there it is",
+    "Set it up in a minute from your phone, on the radar's web page"
   ],
-  "published": "2026-12-18T11:36:04Z",
+  "published": "2026-12-29T18:30:45Z",
   "chip": "v3"
 }
