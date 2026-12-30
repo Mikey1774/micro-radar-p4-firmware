@@ -1,18 +1,18 @@
 {
   "channel": "test",
-  "version": "0.1.691-p4-dev",
-  "build": 691,
-  "elf_sha256": "cfd82fb7dfaae5d451df61a002c0af1493b6cd8e4d7b055c518d61aacbadf22c",
-  "url": "https://github.com/Mikey1774/micro-radar-p4-firmware/releases/download/b691-5efd7024/micro-radar-p4-v3.bin",
+  "version": "0.1.692-p4-dev",
+  "build": 692,
+  "elf_sha256": "d269485aea0ab3c8d9f3a707b038d5cc151b1201a1805bc8b37e32f4de65a88d",
+  "url": "https://github.com/Mikey1774/micro-radar-p4-firmware/releases/download/b692-c6af9de8/micro-radar-p4-v3.bin",
   "size": 6426624,
-  "sha256": "30bc4a8b2a0298322ed9e02ef0ecb1def07ad55a464e9a8c7833da1b60ca08ab",
-  "commit": "6b12c4e12f7d6327900bae17de109da36d7a9f51",
+  "sha256": "6622ce04a427da2c761e12b7b15e117a3e4b8b2b6f393d3e2dcb06cd84c45f67",
+  "commit": "46592414512fada12a7006c58568b2f6ab492e3d",
   "notes": [
     "NEW: Orientate - your radar now matches the view from your window!",
     "Plane on your left? It's on the left of the screen too",
     "Look at the radar, look up, and there it is",
     "Set it up in a minute from your phone, on the radar's web page"
   ],
-  "published": "2026-12-29T18:30:45Z",
+  "published": "2026-12-30T23:34:36Z",
   "chip": "v3"
 }
