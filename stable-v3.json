@@ -1,22 +1,18 @@
 {
   "channel": "stable",
-  "version": "0.1.687-p4-dev",
-  "build": 687,
-  "elf_sha256": "4083e2d5783a488268a2022f93d82c1e24e91bb927be69b47094bc07d4f4121c",
-  "url": "https://github.com/Mikey1774/micro-radar-p4-firmware/releases/download/b687-6097a101/micro-radar-p4-v3.bin",
+  "version": "0.1.692-p4-dev",
+  "build": 692,
+  "elf_sha256": "d269485aea0ab3c8d9f3a707b038d5cc151b1201a1805bc8b37e32f4de65a88d",
+  "url": "https://github.com/Mikey1774/micro-radar-p4-firmware/releases/download/b692-c6af9de8/micro-radar-p4-v3.bin",
   "size": 6426624,
-  "sha256": "09599c55a1570d37bff2707ec49ea05e2c53d89b5df38a428a1e79cd97c75ba4",
-  "commit": "bdf7cb97f7a889b476bff0a798408c46266aabc4",
+  "sha256": "6622ce04a427da2c761e12b7b15e117a3e4b8b2b6f393d3e2dcb06cd84c45f67",
+  "commit": "46592414512fada12a7006c58568b2f6ab492e3d",
   "notes": [
-    "New look: black glass and A380 cockpit colours on the radar and the phone page",
-    "Update pill now sits at the bottom, with a Later button; safer failed updates",
-    "Clock sets itself as soon as WiFi joins; plain green read-out digits",
-    "Setup's All set screen shows map and aircraft progress",
-    "Airport mode: airfield view, clear runway names, clearer Arrivals/Departures keys",
-    "Map chooser: green round the map in use",
-    "Holding a finger on the map no longer does anything",
-    "Airport card and Following pill are easier to read"
+    "NEW: Orientate - your radar now matches the view from your window!",
+    "Plane on your left? It's on the left of the screen too",
+    "Look at the radar, look up, and there it is",
+    "Set it up in a minute from your phone, on the radar's web page"
   ],
-  "published": "2026-12-18T11:36:04Z",
+  "published": "2026-12-30T23:34:36Z",
   "chip": "v3"
 }
